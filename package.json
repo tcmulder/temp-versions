@@ -1,0 +1,17 @@
+{
+	"name": "updates-template",
+	"private": true,
+	"description": "WordPress Playground for the plugin in plugins/example",
+	"engines": {
+		"node": ">=24.18"
+	},
+	"scripts": {
+		"start": "wp-playground-cli start --path=./plugins/example --wp=7.1 --php=8.3",
+		"playground": "npm start",
+		"playground:reset": "wp-playground-cli start --path=./plugins/example --wp=7.1 --php=8.3 --reset",
+		"wp": "node ./scripts/wp.mjs"
+	},
+	"devDependencies": {
+		"@wp-playground/cli": "^3.1.73"
+	}
+}
