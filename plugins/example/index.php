@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Updates Template
  * Description: Minimal reference plugin for self-hosted WordPress plugin updates.
- * Version:     1.0.0
+ * Version:     1.0.1
  * Requires at least: 7.1
  * Tested up to: 7.1
  * Requires PHP: 8.3
